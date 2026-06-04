@@ -42,4 +42,4 @@ sphinxcontrib.googleanalytics
 thrift
 verboselogs
 yapf
-yarl>=1.7.2
+yarl>=1.24.2
